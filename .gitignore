@@ -1,0 +1,10 @@
+.metadata/
+node_modules/
+dist/
+build/
+target/
+.settings/
+.idea/
+.vscode/
+*.log
+.env
